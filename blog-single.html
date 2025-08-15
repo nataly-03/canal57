@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>EN VIVO - CVC 57.1 HD EL ALTO</title>
+  <meta content="Transmisión en vivo del canal CVC 57.1 HD de El Alto, Bolivia." name="description">
+  <meta content="CVC, En Vivo, YouTube Live, Televisión" name="keywords">
+
+  <!-- Favicons -->
+  <link href="assets/img/logo.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700|Raleway:300,400,500,700|Poppins:300,400,500,600,700" rel="stylesheet">
+
+  <!-- Vendor CSS -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+
+  <!-- Main CSS -->
+  <link href="assets/css/style.css" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- ======= Header ======= -->
+  <header id="header" class="fixed-top d-flex align-items-center">
+    <div class="container d-flex align-items-center">
+      <img src="assets/img/logo.png" alt="Logo del canal CVC 57.1 HD" style="height: 45px; margin-right: 10px;">
+      <h1 class="logo me-auto"><a href="index.html">CVC 57.1 HD EL ALTO</a></h1>
+      <nav id="navbar" class="navbar">
+        <ul>
+          <li><a href="portfolio.html">NOTICIAS</a></li>
+          <li class="dropdown"><a href="#"><span>CVC</span> <i class="bi bi-chevron-down"></i></a>
+            <ul>
+              <li><a href="apthapi.html">APTHAPI</a></li>
+              <li><a href="negocios.html">CVC NEGOCIOS</a></li>
+              <li><a href="viva.html">VIVA LA GENTE</a></li>
+              <li><a href="hablando.html">HABLANDO EN SERIO</a></li>
+            </ul>
+          </li>
+          <li><a href="about.html">NOVELAS Y SERIES</a></li>
+          <li class="dropdown"><a href="#"><span>VER MÁS</span> <i class="bi bi-chevron-down"></i></a>
+            <ul>
+              <li><a href="contact.html">CONTACTOS</a></li>
+              <li><a href="services.html">PARROQUIA</a></li>
+              <li><a href="testimonials.html">OTRA OPCION</a></li>
+            </ul>
+          </li>
+          <li><a href="blog-single.html" class="getstarted active bi bi-broadcast"> EN VIVO</a></li>
+        </ul>
+        <i class="bi bi-list mobile-nav-toggle"></i>
+      </nav>
+    </div>
+  </header><!-- End Header -->
+
+  <!-- ======= Breadcrumbs ======= -->
+  <section id="breadcrumbs" class="breadcrumbs pt-5">
+    <div class="container">
+      <div class="d-flex justify-content-between align-items-center">
+        <h2>Señal en vivo</h2>
+        <ol>
+          <li><a class="breadcrumb-link" href="index.html">Inicio</a></li>
+          <li>En Vivo</li>
+          <li>Programas</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= Sección Live Stream ======= -->
+  <section id="live-stream" class="pt-4 pb-5">
+    <div class="container">
+
+      <h2 class="text-center">Señal en vivo</h2>
+      <p class="text-center text-muted">CVC 57.1 HD · El Alto · La Paz</p>
+
+      <div class="d-flex justify-content-center mb-3 align-items-center">
+        <span id="live-status" class="badge bg-danger fs-6 me-3">🔴 En vivo</span>
+
+        <!-- Selector actualizado -->
+        <label for="live-stream-selector" class="me-2 mb-0">Selecciona programa en vivo:</label>
+        <select id="live-stream-selector" class="form-select w-auto">
+          <!-- Twitch como opción por defecto -->
+          <option value="https://player.twitch.tv/?channel=natydavalos_03&parent=cvc57.netlify.app" selected>CVC EN VIVO - Twitch</option>
+
+          <!-- Enlace en vivo actual Facebook -->
+          <option value="https://www.facebook.com/plugins/video.php?height=314&href=https%3A%2F%2Fwww.facebook.com%2F61572921915480%2Fvideos%2F1404496964140478%2F&show_text=false&width=560&t=0">CVC NOTICIAS - Facebook</option>
+
+          <!-- APTHAPI -->
+          <option value="https://www.facebook.com/plugins/video.php?height=314&href=https%3A%2F%2Fwww.facebook.com%2F100063563231950%2Fvideos%2F592983393884153%2F&show_text=false&width=560&t=0">APTHAPI - Facebook</option>
+
+          <!-- CVC NEGOCIOS -->
+          <option value="https://www.facebook.com/plugins/video.php?height=314&href=https%3A%2F%2Fwww.facebook.com%2F100083404366117%2Fvideos%2F1063950759209714%2F&show_text=false&width=560&t=0">CVC NEGOCIOS - Facebook</option>
+
+          <!-- VIVA LA GENTE -->
+          <option value="https://www.facebook.com/plugins/video.php?height=314&href=https%3A%2F%2Fwww.facebook.com%2F100033841465119%2Fvideos%2F4016261292021444%2F&show_text=false&width=560&t=0">VIVA LA GENTE - Facebook</option>
+
+          <!-- HABLANDO EN SERIO -->
+          <option value="https://www.facebook.com/plugins/video.php?height=314&href=https%3A%2F%2Fwww.facebook.com%2F100033841465119%2Fvideos%2F2241455499642328%2F&show_text=false&width=560&t=0">HABLANDO EN SERIO - Facebook</option>
+        </select>
+      </div>
+
+      <div class="ratio ratio-16x9 mb-4">
+        <iframe
+          id="live-video-iframe"
+          src="https://player.twitch.tv/?channel=natydavalos_03&parent=cvc57.netlify.app"
+          frameborder="0"
+          allowfullscreen="true"
+          scrolling="no"
+          height="480"
+          width="720">
+        </iframe>
+      </div>
+
+      <ul class="list-group">
+        <li class="list-group-item"><i class="bi bi-broadcast"></i> Canal Virgen de Copacabana 57.1HD</li>
+        <li class="list-group-item"><i class="bi bi-geo-alt"></i> Regiones: La Paz, El Alto</li>
+        <li class="list-group-item"><i class="bi bi-calendar-event"></i> Fecha: <time datetime="2025-07-14">14 julio, 2025</time></li>
+      </ul>
+
+    </div>
+  </section>
+
+  <!-- ======= Últimas Noticias ======= -->
+  <section id="recent-news" class="pb-5">
+    <div class="container">
+      <h3>Últimas noticias</h3>
+      <div class="row">
+        <!-- Noticia 1 -->
+        <div class="col-md-4 mb-4">
+          <div class="card">
+            <img src="assets/img/portfolio/noticias/notic1.jpg" class="card-img-top" alt="Noticia">
+            <div class="card-body">
+              <h5 class="card-title">Joven Asesinado tras salida nocturna</h5>
+              <p class="card-text text-muted">Julio</p>
+              <a href="https://www.facebook.com/photo?fbid=1527335718404462&set=a.764991427972232" class="btn btn-sm btn-primary">Leer más</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Noticia 2 -->
+        <div class="col-md-4 mb-4">
+          <div class="card">
+            <img src="assets/img/portfolio/noticias/notic2.jpg" class="card-img-top" alt="Noticia">
+            <div class="card-body">
+              <h5 class="card-title">Niño de dos años pierde la vida</h5>
+              <p class="card-text text-muted">Julio</p>
+              <a href="https://www.facebook.com/photo?fbid=1527335718404462&set=a.764991427972232" class="btn btn-sm btn-primary">Leer más</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Noticia 3 -->
+        <div class="col-md-4 mb-4">
+          <div class="card">
+            <img src="assets/img/portfolio/noticias/notic3.jpg" class="card-img-top" alt="Noticia">
+            <div class="card-body">
+              <h5 class="card-title">El alcalde de La Paz, Iván Arias</h5>
+              <p class="card-text text-muted">Julio</p>
+              <a href="https://www.facebook.com/photo?fbid=1527335718404462&set=a.764991427972232" class="btn btn-sm btn-primary">Leer más</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= Footer ======= -->
+  <footer id="footer" class="bg-light py-4 text-center">
+    <div class="container">
+      <p class="mb-0">© 2025 CVC 57.1 HD EL ALTO. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Vendor JS -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Custom JS para cambiar transmisión -->
+  <script>
+    const selector = document.getElementById('live-stream-selector');
+    const iframe = document.getElementById('live-video-iframe');
+
+    selector.addEventListener('change', () => {
+      iframe.src = selector.value;
+    });
+  </script>
+</body>
+
+</html>
+
